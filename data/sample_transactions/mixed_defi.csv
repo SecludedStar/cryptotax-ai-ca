@@ -1,0 +1,117 @@
+timestamp,type,asset,amount,cost_cad,fee_cad,counter_asset,counter_amount,tx_hash,notes
+2025-01-03 09:15:22,buy,BTC,0.05000000,2875.00,5.00,,,,Exchange buy - Kraken
+2025-01-03 09:18:45,buy,ETH,1.50000000,4725.00,8.00,,,,Exchange buy - Kraken
+2025-01-07 14:30:00,staking_reward,ETH,0.00850000,26.78,0.00,,,0x4a3b8f1c2d5e6a7b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b,January staking reward - Lido
+2025-01-10 11:22:33,swap,ETH,0.50000000,1575.00,12.50,USDC,1570.00,0x1234abcd5678ef901234abcd5678ef901234abcd5678ef901234abcd5678ef90,Uniswap V3 swap ETH to USDC
+2025-01-10 11:22:33,gas_fee,ETH,0.00380000,11.97,,,,,Gas for Uniswap swap
+2025-01-15 08:45:12,buy,ETH,2.00000000,6320.00,10.50,,,,Exchange buy - Kraken
+2025-01-20 16:33:41,transfer,ETH,2.00000000,,0.00,,,0xaabb1122ccdd3344eeff5566aabb7788ccdd9900eeff1122aabb3344ccdd5566,Move to MetaMask wallet
+2025-01-20 16:33:41,gas_fee,ETH,0.00210000,6.62,,,,,Gas for transfer
+2025-01-22 10:05:17,swap,USDC,1570.00,1570.00,8.75,ETH,0.49500000,0x5566778899aabbccddeeff00112233445566778899aabbccddeeff0011223344,Uniswap V3 swap USDC back to ETH
+2025-01-22 10:05:17,gas_fee,ETH,0.00420000,13.23,,,,,Gas for Uniswap swap
+2025-01-28 19:12:50,buy,SOL,20.00000000,2680.00,5.50,,,,Exchange buy - Kraken
+2025-02-01 07:00:00,staking_reward,ETH,0.00920000,29.71,0.00,,,0xdead1234beef5678cafe9012deca3456fade7890babe1234cafe5678dead9012,February staking reward - Lido
+2025-02-05 13:40:22,buy,BTC,0.03000000,1794.00,3.75,,,,Exchange buy - Kraken
+2025-02-08 15:22:18,swap,ETH,1.00000000,3280.00,18.40,LINK,185.00000000,0xaaaa1111bbbb2222cccc3333dddd4444eeee5555ffff6666aaaa7777bbbb8888,Uniswap swap ETH to LINK
+2025-02-08 15:22:18,gas_fee,ETH,0.00550000,18.04,,,,,Gas for swap
+2025-02-12 09:30:00,buy,ETH,1.00000000,3350.00,6.00,,,,Exchange buy - Newton
+2025-02-14 20:15:33,nft_purchase,ETH,0.25000000,837.50,15.20,,,0xcccc4444dddd5555eeee6666ffff7777aaaa8888bbbb9999cccc0000dddd1111,Purchased BasePunk #4291 on OpenSea
+2025-02-14 20:15:33,gas_fee,ETH,0.00680000,22.71,,,,,Gas for NFT purchase
+2025-02-19 11:45:00,transfer,BTC,0.08000000,,0.00,,,,Transfer between own wallets - Kraken to Ledger
+2025-02-24 14:20:45,sell,ETH,0.80000000,2760.00,5.00,,,,Exchange sell - small gain
+2025-02-28 17:55:12,swap,ETH,0.50000000,1700.00,14.30,UNI,135.00000000,0x1111aaaa2222bbbb3333cccc4444dddd5555eeee6666ffff7777aaaa8888bbbb,Uniswap swap ETH to UNI
+2025-02-28 17:55:12,gas_fee,ETH,0.00480000,16.32,,,,,Gas for swap
+2025-03-01 07:00:00,staking_reward,ETH,0.01050000,35.28,0.00,,,0xfeed1234face5678bead9012deaf3456beef7890cafe1234dace5678fade9012,March staking reward - Lido
+2025-03-05 10:12:33,buy,BTC,0.04000000,2564.00,5.25,,,,Exchange buy - Kraken
+2025-03-08 16:44:21,lp_deposit,ETH,1.00000000,3380.00,22.50,USDC,3375.00,0x9999aaaa8888bbbb7777cccc6666dddd5555eeee4444ffff3333aaaa2222bbbb,Uniswap V3 ETH/USDC LP deposit
+2025-03-08 16:44:21,gas_fee,ETH,0.00720000,24.34,,,,,Gas for LP deposit
+2025-03-12 08:30:15,buy,ETH,1.50000000,5325.00,9.00,,,,Exchange buy - Kraken
+2025-03-15 21:08:42,swap,ETH,0.30000000,1080.00,9.80,PEPE,45000000.00000000,0x2222bbbb3333cccc4444dddd5555eeee6666ffff7777aaaa8888bbbb9999cccc,Uniswap swap ETH to PEPE - speculative
+2025-03-15 21:08:42,gas_fee,ETH,0.00390000,14.04,,,,,Gas for swap
+2025-03-20 12:00:00,sell,BTC,0.02500000,1637.50,3.50,,,,Exchange sell at a loss
+2025-03-25 09:45:00,airdrop,AERO,5000.00000000,,0.00,,,0x3333cccc4444dddd5555eeee6666ffff7777aaaa8888bbbb9999cccc0000dddd,Aerodrome Finance airdrop - unknown FMV at receipt
+2025-03-28 15:30:22,buy,ETH,0.50000000,1825.00,3.75,,,,Exchange buy - Newton
+2025-04-01 07:00:00,staking_reward,ETH,0.01120000,40.88,0.00,,,0xabcd1234efab5678cdef9012abcd3456efab7890cdef1234abcd5678efab9012,April staking reward - Lido
+2025-04-05 10:20:18,sell,SOL,10.00000000,1920.00,4.00,,,,Exchange sell - SOL gain
+2025-04-09 14:55:33,swap,PEPE,45000000.00000000,1080.00,11.20,ETH,0.28000000,0x4444dddd5555eeee6666ffff7777aaaa8888bbbb9999cccc0000dddd1111eeee,Sell PEPE back to ETH - small loss
+2025-04-09 14:55:33,gas_fee,ETH,0.00510000,18.62,,,,,Gas for swap
+2025-04-14 11:30:00,buy,BTC,0.02000000,1310.00,2.75,,,,Exchange buy - Kraken
+2025-04-18 19:22:45,sell,ETH,1.20000000,4440.00,8.00,,,,Exchange sell - gain
+2025-04-22 08:15:00,transfer,ETH,0.50000000,,0.00,,,0x5555eeee6666ffff7777aaaa8888bbbb9999cccc0000dddd1111eeee2222ffff,Move from MetaMask to Kraken
+2025-04-22 08:15:00,gas_fee,ETH,0.00280000,10.22,,,,,Gas for transfer
+2025-04-28 16:40:12,buy,ETH,1.00000000,3520.00,6.25,,,,Exchange buy - Kraken
+2025-05-01 07:00:00,staking_reward,ETH,0.01280000,44.16,0.00,,,0xbeef1234cafe5678dead9012face3456bead7890deaf1234feed5678babe9012,May staking reward - Lido
+2025-05-06 12:18:33,sell,LINK,185.00000000,3145.00,6.50,,,,Exchange sell LINK - gain
+2025-05-10 09:45:21,buy,BTC,0.06000000,3708.00,7.50,,,,Exchange buy - larger position
+2025-05-14 20:30:00,swap,ETH,0.80000000,2720.00,16.80,USDC,2710.00,0x6666ffff7777aaaa8888bbbb9999cccc0000dddd1111eeee2222ffff3333aaaa,Uniswap swap ETH to USDC
+2025-05-14 20:30:00,gas_fee,ETH,0.00460000,15.64,,,,,Gas for swap
+2025-05-19 15:12:44,sell,UNI,135.00000000,1620.00,3.25,,,,Exchange sell UNI - loss
+2025-05-23 10:00:00,lp_withdrawal,ETH,1.05000000,3570.00,19.80,USDC,3320.00,0x7777aaaa8888bbbb9999cccc0000dddd1111eeee2222ffff3333aaaa4444bbbb,Uniswap V3 ETH/USDC LP withdrawal
+2025-05-23 10:00:00,gas_fee,ETH,0.00680000,23.12,,,,,Gas for LP withdrawal
+2025-05-28 13:25:18,buy,SOL,15.00000000,2625.00,5.50,,,,Exchange buy - Kraken
+2025-06-01 07:00:00,staking_reward,ETH,0.01350000,46.98,0.00,,,0xaacc1234bbdd5678ccee9012ddff3456eeaa7890ffbb1234aacc5678bbdd9012,June staking reward - Lido
+2025-06-05 11:40:33,buy,ETH,2.00000000,6960.00,11.50,,,,Exchange buy - Kraken
+2025-06-10 17:22:15,sell,BTC,0.04000000,2648.00,5.50,,,,Exchange sell - gain
+2025-06-15 14:50:00,swap,ETH,0.60000000,2100.00,13.90,ARB,1680.00000000,0x8888bbbb9999cccc0000dddd1111eeee2222ffff3333aaaa4444bbbb5555cccc,Uniswap swap ETH to ARB
+2025-06-15 14:50:00,gas_fee,ETH,0.00410000,14.35,,,,,Gas for swap
+2025-06-20 09:30:00,fork,BCC,0.15000000,,0.00,,,0x9999cccc0000dddd1111eeee2222ffff3333aaaa4444bbbb5555cccc6666dddd,Received fork token - Bitcoin Cash from BTC holding
+2025-06-25 16:15:42,sell,SOL,12.00000000,2220.00,4.50,,,,Exchange sell SOL - small gain
+2025-06-30 19:45:00,buy,BTC,0.02000000,1336.00,2.75,,,,Exchange buy - Kraken
+2025-07-01 07:00:00,staking_reward,ETH,0.01180000,37.76,0.00,,,0xddee1234ffaa5678bbcc9012ddee3456ffaa7890bbcc1234ddee5678ffaa9012,July staking reward - Lido
+2025-07-06 10:20:15,sell,ETH,0.75000000,2437.50,4.50,,,,Exchange sell - loss (superficial loss setup)
+2025-07-08 14:00:00,buy,ETH,0.75000000,2400.00,4.50,,,,Exchange buy - repurchase within 30 days (SUPERFICIAL LOSS)
+2025-07-12 08:55:33,swap,USDC,2710.00,2710.00,10.50,ETH,0.83000000,0xaaaa0000bbbb1111cccc2222dddd3333eeee4444ffff5555aaaa6666bbbb7777,Uniswap swap USDC to ETH
+2025-07-12 08:55:33,gas_fee,ETH,0.00350000,11.20,,,,,Gas for swap
+2025-07-18 15:30:00,buy,BTC,0.03000000,1893.00,3.75,,,,Exchange buy - Kraken
+2025-07-23 11:12:45,sell,ARB,1680.00000000,1848.00,3.75,,,,Exchange sell ARB - loss
+2025-07-28 20:00:00,transfer,BTC,0.10000000,,0.00,,,,Transfer to Ledger - own wallet
+2025-08-01 07:00:00,staking_reward,ETH,0.00980000,29.40,0.00,,,0xeeff1234aabb5678ccdd9012eeff3456aabb7890ccdd1234eeff5678aabb9012,August staking reward - Lido
+2025-08-05 09:30:22,buy,ETH,1.50000000,4500.00,7.50,,,,Exchange buy - Kraken
+2025-08-10 13:45:00,swap,ETH,0.40000000,1200.00,11.60,AERO,4800.00000000,0xbbbb0000cccc1111dddd2222eeee3333ffff4444aaaa5555bbbb6666cccc7777,Uniswap swap ETH to AERO
+2025-08-10 13:45:00,gas_fee,ETH,0.00520000,15.60,,,,,Gas for swap
+2025-08-15 16:20:18,,ETH,0.20000000,,,,,0xcccc0000dddd1111eeee2222ffff3333aaaa4444bbbb5555cccc6666dddd7777,Missing transaction type - data quality issue
+2025-08-20 10:55:00,buy,BTC,0.02500000,1495.00,3.00,,,,Exchange buy - Newton
+2025-08-25 19:30:33,sell,AERO,2500.00000000,625.00,2.50,,,,Partial AERO sell
+2025-08-28 14:10:00,buy,SOL,25.00000000,4375.00,9.00,,,,Exchange buy - large SOL position
+2025-09-01 07:00:00,staking_reward,ETH,0.01420000,44.73,0.00,,,0xffaa1234bbcc5678ddee9012ffaa3456bbcc7890ddee1234ffaa5678bbcc9012,September staking reward - Lido
+2025-09-06 11:25:42,sell,ETH,1.00000000,3200.00,5.50,,,,Exchange sell - minor loss
+2025-09-10 08:40:15,buy,BTC,0.04000000,2520.00,5.00,,,,Exchange buy - Kraken
+2025-09-15 17:55:00,swap,ETH,0.70000000,2240.00,15.30,WBTC,0.03500000,0xdddd0000eeee1111ffff2222aaaa3333bbbb4444cccc5555dddd6666eeee7777,Uniswap swap ETH to WBTC
+2025-09-15 17:55:00,gas_fee,ETH,0.00610000,19.52,,,,,Gas for swap
+2025-09-20 12:30:00,buy,ETH,0.50000000,,3.25,,,,Exchange buy - missing cost_cad - data quality issue
+2025-09-25 15:40:22,sell,SOL,20.00000000,4200.00,8.50,,,,Exchange sell SOL - gain
+2025-09-28 09:15:00,transfer,ETH,1.00000000,,0.00,,,0xeeee0000ffff1111aaaa2222bbbb3333cccc4444dddd5555eeee6666ffff7777,Move to staking contract
+2025-09-28 09:15:00,gas_fee,ETH,0.00290000,9.28,,,,,Gas for transfer
+2025-10-01 07:00:00,staking_reward,ETH,0.01550000,51.15,0.00,,,0xaabb0000ccdd1111eeff2222aabb3333ccdd4444eeff5555aabb6666ccdd7777,October staking reward - Lido
+2025-10-05 10:50:33,buy,BTC,0.05000000,3275.00,6.50,,,,Exchange buy - Kraken
+2025-10-10 14:22:18,sell,WBTC,0.03500000,2310.00,4.75,,,,Exchange sell WBTC - gain
+2025-10-15 18:30:00,swap,ETH,1.20000000,4080.00,21.40,USDC,4050.00,0xffff0000aaaa1111bbbb2222cccc3333dddd4444eeee5555ffff6666aaaa7777,Uniswap swap ETH to USDC - large
+2025-10-15 18:30:00,gas_fee,ETH,0.00750000,25.50,,,,,Gas for swap
+2025-10-20 11:00:00,buy,ETH,2.50000000,8875.00,15.00,,,,Exchange buy - large position
+2025-10-22 09:45:12,sell,BTC,0.03000000,2010.00,4.00,,,,Exchange sell - gain
+2025-10-28 16:30:00,swap,USDC,4050.00,4050.00,12.80,ETH,1.12000000,0x0000aaaa1111bbbb2222cccc3333dddd4444eeee5555ffff6666aaaa7777bbbb,Uniswap swap USDC back to ETH
+2025-10-28 16:30:00,gas_fee,ETH,0.00430000,15.27,,,,,Gas for swap
+2025-11-01 07:00:00,staking_reward,ETH,0.01680000,63.84,0.00,,,0xbbcc0000ddee1111ffaa2222bbcc3333ddee4444ffaa5555bbcc6666ddee7777,November staking reward - Lido
+2025-11-05 13:15:45,buy,BTC,0.10000000,6820.00,13.50,,,,Exchange buy - conviction buy
+2025-11-08 10:30:22,sell,ETH,2.00000000,8500.00,14.00,,,,Exchange sell - large gain
+2025-11-12 17:45:00,swap,ETH,0.50000000,2125.00,13.20,OP,1850.00000000,0x1111bbbb2222cccc3333dddd4444eeee5555ffff6666aaaa7777bbbb8888cccc,Uniswap swap ETH to OP
+2025-11-12 17:45:00,gas_fee,ETH,0.00380000,16.15,,,,,Gas for swap
+2025-11-16 08:20:00,buy,SOL,10.00000000,2750.00,5.50,,,,Exchange buy - SOL rally
+2025-11-20 14:55:33,sell,AERO,7300.00000000,2555.00,5.25,,,,Sell remaining AERO (airdrop + purchased)
+2025-11-25 11:30:00,sell,OP,1850.00000000,2405.00,5.00,,,,Exchange sell OP - gain
+2025-11-28 19:00:15,buy,BTC,0.02000000,1390.00,2.75,,,,Exchange buy - Kraken
+2025-12-01 07:00:00,staking_reward,ETH,0.01850000,75.85,0.00,,,0xccdd0000eeff1111aabb2222ccdd3333eeff4444aabb5555ccdd6666eeff7777,December staking reward - Lido
+2025-12-05 10:40:22,buy,ETH,1.00000000,4100.00,7.00,,,,Exchange buy - Kraken
+2025-12-08 15:15:00,sell,BTC,0.06000000,4140.00,8.25,,,,Exchange sell - year-end profit taking
+2025-12-10 09:00:00,buy,BTC,0.01500000,1017.00,2.00,,,,Exchange buy - small DCA
+2025-12-12 18:30:45,swap,ETH,0.30000000,1230.00,10.90,DAI,1220.00,0x2222cccc3333dddd4444eeee5555ffff6666aaaa7777bbbb8888cccc9999dddd,Uniswap swap ETH to DAI
+2025-12-12 18:30:45,gas_fee,ETH,0.00400000,16.40,,,,,Gas for swap
+2025-12-15 12:20:00,sell,SOL,15.00000000,3900.00,7.75,,,,Exchange sell SOL - gain
+2025-12-18 08:45:33,buy,ETH,0.50000000,2075.00,3.50,,,, Exchange buy - Newton
+2025-12-20 14:00:00,transfer,ETH,2.00000000,,0.00,,,0x3333dddd4444eeee5555ffff6666aaaa7777bbbb8888cccc9999dddd0000eeee,Year-end consolidation to cold storage
+2025-12-20 14:00:00,gas_fee,ETH,0.00310000,12.71,,,,,Gas for transfer
+2025-12-22 16:30:00,sell,BCC,0.15000000,45.00,1.50,,,,Sell fork token - small amount
+2025-12-24 10:00:00,buy,BTC,0.00500000,345.00,1.25,,,,Christmas Eve small buy
+2025-12-28 11:30:15,sell,DAI,1220.00,1220.00,2.50,,,,Convert DAI to CAD
+2025-12-30 09:00:00,buy,ETH,0.10000000,,,,,,Missing cost and fee data - data quality issue
+2025-12-31 23:59:00,staking_reward,ETH,0.00650000,27.30,0.00,,,0xddee0000ffaa1111bbcc2222ddee3333ffaa4444bbcc5555ddee6666ffaa7777,Year-end staking reward - Lido

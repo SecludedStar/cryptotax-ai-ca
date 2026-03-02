@@ -1,0 +1,142 @@
+Date,Transaction Type,Asset,Quantity,Price,Amount (CAD),Fee (CAD),Transaction Hash,Notes
+2025-01-05,Buy,BTC,0.01200000,57500.00,690.00,2.50,,DCA weekly buy
+2025-01-05,Buy,ETH,0.15000000,3150.00,472.50,1.75,,DCA weekly buy
+2025-01-12,Buy,BTC,0.01200000,58200.00,698.40,2.50,,DCA weekly buy
+2025-01-12,Buy,ETH,0.15000000,3200.00,480.00,1.75,,DCA weekly buy
+2025-01-15,Staking,ETH,0.00180000,3175.00,5.72,0.00,,Weekly ETH staking reward
+2025-01-19,Buy,BTC,0.01200000,56800.00,681.60,2.50,,DCA weekly buy
+2025-01-19,Buy,SOL,5.00000000,132.00,660.00,2.25,,First SOL purchase
+2025-01-22,Staking,ETH,0.00175000,3160.00,5.53,0.00,,Weekly ETH staking reward
+2025-01-26,Buy,BTC,0.01200000,57900.00,694.80,2.50,,DCA weekly buy
+2025-01-26,Buy,ETH,0.15000000,3100.00,465.00,1.75,,DCA weekly buy
+2025-01-29,Staking,ETH,0.00182000,3140.00,5.71,0.00,,Weekly ETH staking reward
+2025-02-02,Buy,BTC,0.01200000,59100.00,709.20,2.50,,DCA weekly buy
+2025-02-02,Buy,ETH,0.15000000,3280.00,492.00,1.75,,DCA weekly buy
+2025-02-05,Staking,ETH,0.00178000,3290.00,5.86,0.00,,Weekly ETH staking reward
+2025-02-05,Staking,SOL,0.08500000,128.00,10.88,0.00,,SOL staking reward
+2025-02-09,Buy,BTC,0.01200000,60500.00,726.00,2.50,,DCA weekly buy
+2025-02-12,Staking,ETH,0.00181000,3350.00,6.06,0.00,,Weekly ETH staking reward
+2025-02-16,Buy,BTC,0.01500000,61200.00,918.00,3.25,,Increased DCA amount
+2025-02-16,Buy,SOL,8.00000000,145.00,1160.00,3.50,,SOL accumulation
+2025-02-19,Staking,ETH,0.00179000,3380.00,6.05,0.00,,Weekly ETH staking reward
+2025-02-19,Staking,SOL,0.09200000,142.00,13.06,0.00,,SOL staking reward
+2025-02-23,Buy,BTC,0.01500000,62800.00,942.00,3.25,,DCA weekly buy
+2025-02-23,Buy,ETH,0.20000000,3400.00,680.00,2.50,,Increased ETH DCA
+2025-02-26,Staking,ETH,0.00183000,3420.00,6.26,0.00,,Weekly ETH staking reward
+2025-03-01,Buy,BTC,0.01500000,64100.00,961.50,3.25,,DCA weekly buy
+2025-03-04,Staking,ETH,0.00180000,3450.00,6.21,0.00,,Weekly ETH staking reward
+2025-03-04,Staking,SOL,0.10100000,155.00,15.66,0.00,,SOL staking reward
+2025-03-08,Sell,BTC,0.02000000,65500.00,1310.00,4.75,,Taking some profits
+2025-03-08,Buy,SOL,10.00000000,168.00,1680.00,5.00,,SOL dip buy
+2025-03-10,Deposit,BTC,0.03000000,,,0.00,bc1q9h5yjqka3csw5earxnf5wy6kgfmqxfkavmj0ew,Received from Shakepay
+2025-03-11,Staking,ETH,0.00177000,3500.00,6.20,0.00,,Weekly ETH staking reward
+2025-03-15,Buy,BTC,0.01500000,63900.00,958.50,3.25,,DCA weekly buy
+2025-03-18,Staking,ETH,0.00182000,3520.00,6.41,0.00,,Weekly ETH staking reward
+2025-03-18,Staking,SOL,0.11500000,165.00,18.98,0.00,,SOL staking reward
+2025-03-22,Buy,ETH,0.20000000,3550.00,710.00,2.50,,DCA weekly buy
+2025-03-25,Staking,ETH,0.00180000,3560.00,6.41,0.00,,Weekly ETH staking reward
+2025-03-29,Buy,BTC,0.01500000,65200.00,978.00,3.25,,DCA weekly buy
+2025-04-01,Staking,ETH,0.00184000,3580.00,6.59,0.00,,Weekly ETH staking reward
+2025-04-01,Staking,SOL,0.12000000,172.00,20.64,0.00,,SOL staking reward
+2025-04-05,Sell,ETH,0.50000000,3650.00,1825.00,6.50,,Partial ETH sell - gain
+2025-04-08,Staking,ETH,0.00176000,3620.00,6.37,0.00,,Weekly ETH staking reward
+2025-04-10,Airdrop,USDC,25.00000000,1.36,34.00,0.00,,Wealthsimple referral bonus
+2025-04-12,Buy,BTC,0.01500000,63800.00,957.00,3.25,,DCA weekly buy
+2025-04-15,Staking,ETH,0.00181000,3600.00,6.52,0.00,,Weekly ETH staking reward
+2025-04-15,Staking,SOL,0.11800000,178.00,21.00,0.00,,SOL staking reward
+2025-04-19,Withdrawal,BTC,0.05000000,,,0.00,bc1qar0srrr7xfkvy5l643lydnw9re59gtzzwf5mdq,Move to cold storage
+2025-04-22,Staking,ETH,0.00179000,3640.00,6.52,0.00,,Weekly ETH staking reward
+2025-04-26,Buy,BTC,0.01500000,62500.00,937.50,3.25,,DCA weekly buy
+2025-04-29,Staking,ETH,0.00183000,3580.00,6.55,0.00,,Weekly ETH staking reward
+2025-04-29,Staking,SOL,0.12500000,180.00,22.50,0.00,,SOL staking reward
+2025-05-03,Buy,BTC,0.01500000,61800.00,927.00,3.25,,DCA weekly buy
+2025-05-06,Staking,ETH,0.00180000,3400.00,6.12,0.00,,Weekly ETH staking reward
+2025-05-10,Buy,ETH,0.25000000,3380.00,845.00,3.00,,Larger ETH buy on dip
+2025-05-13,Staking,ETH,0.00178000,3350.00,5.96,0.00,,Weekly ETH staking reward
+2025-05-13,Staking,SOL,0.13000000,190.00,24.70,0.00,,SOL staking reward
+2025-05-17,Sell,SOL,12.00000000,198.00,2376.00,7.00,,SOL profit taking
+2025-05-20,Staking,ETH,0.00181000,3370.00,6.10,0.00,,Weekly ETH staking reward
+2025-05-24,Buy,BTC,0.01500000,63400.00,951.00,3.25,,DCA weekly buy
+2025-05-27,Staking,ETH,0.00179000,3390.00,6.07,0.00,,Weekly ETH staking reward
+2025-05-27,Staking,SOL,0.10800000,195.00,21.06,0.00,,SOL staking reward
+2025-06-01,Earnings,BTC,0.00005500,64500.00,3.55,0.00,,Wealthsimple Earn interest
+2025-06-03,Staking,ETH,0.00182000,3450.00,6.28,0.00,,Weekly ETH staking reward
+2025-06-07,Buy,BTC,0.01500000,64800.00,972.00,3.25,,DCA weekly buy
+2025-06-10,Staking,ETH,0.00180000,3470.00,6.25,0.00,,Weekly ETH staking reward
+2025-06-10,Staking,SOL,0.11200000,188.00,21.06,0.00,,SOL staking reward
+2025-06-14,Buy,ETH,0.20000000,3480.00,696.00,2.50,,DCA weekly buy
+2025-06-17,Staking,ETH,0.00183000,3490.00,6.39,0.00,,Weekly ETH staking reward
+2025-06-21,Sell,BTC,0.03000000,66200.00,1986.00,7.00,,Partial sell for expenses
+2025-06-24,Staking,ETH,0.00181000,3510.00,6.35,0.00,,Weekly ETH staking reward
+2025-06-24,Staking,SOL,0.11500000,183.00,21.05,0.00,,SOL staking reward
+2025-06-28,Buy,SOL,15.00000000,185.00,2775.00,8.25,,SOL reaccumulation
+2025-07-01,Staking,ETH,0.00179000,3300.00,5.91,0.00,,Weekly ETH staking reward
+2025-07-01,Earnings,BTC,0.00005200,63000.00,3.28,0.00,,Wealthsimple Earn interest
+2025-07-05,Buy,BTC,0.01500000,62100.00,931.50,3.25,,DCA weekly buy
+2025-07-08,Staking,ETH,0.00182000,3280.00,5.97,0.00,,Weekly ETH staking reward
+2025-07-08,Staking,SOL,0.13500000,175.00,23.63,0.00,,SOL staking reward
+2025-07-12,Sell,ETH,0.30000000,3250.00,975.00,3.50,,Sell at a loss
+2025-07-15,Staking,ETH,0.00180000,3220.00,5.80,0.00,,Weekly ETH staking reward
+2025-07-19,Buy,BTC,0.02000000,61500.00,1230.00,4.25,,Larger buy on dip
+2025-07-22,Staking,ETH,0.00177000,3200.00,5.66,0.00,,Weekly ETH staking reward
+2025-07-22,Staking,SOL,0.14000000,170.00,23.80,0.00,,SOL staking reward
+2025-07-25,Airdrop,PEPE,50000.00,0.000015,0.75,0.00,,Wealthsimple promo airdrop
+2025-07-26,Buy,ETH,0.20000000,3180.00,636.00,2.25,,DCA weekly buy
+2025-07-29,Staking,ETH,0.00183000,3190.00,5.84,0.00,,Weekly ETH staking reward
+2025-08-02,Buy,BTC,0.01500000,59800.00,897.00,3.25,,DCA weekly buy
+2025-08-05,Staking,ETH,0.00180000,3150.00,5.67,0.00,,Weekly ETH staking reward
+2025-08-05,Staking,SOL,0.13800000,172.00,23.74,0.00,,SOL staking reward
+2025-08-10,Sell,PEPE,50000.00,0.000012,0.60,0.00,,Sell meme coin at loss
+2025-08-12,Staking,ETH,0.00181000,3170.00,5.74,0.00,,Weekly ETH staking reward
+2025-08-16,Sell,BTC,0.05000000,60200.00,3010.00,10.50,,Sell for vacation
+2025-08-19,Staking,ETH,0.00178000,3100.00,5.52,0.00,,Weekly ETH staking reward
+2025-08-19,Staking,SOL,0.14200000,174.00,24.71,0.00,,SOL staking reward
+2025-08-23,Buy,SOL,20.00000000,175.00,3500.00,10.00,,Large SOL position
+2025-08-26,Staking,ETH,0.00182000,3120.00,5.68,0.00,,Weekly ETH staking reward
+2025-09-01,Earnings,BTC,0.00005800,62000.00,3.60,0.00,,Wealthsimple Earn interest
+2025-09-02,Staking,ETH,0.00180000,3200.00,5.76,0.00,,Weekly ETH staking reward
+2025-09-02,Staking,SOL,0.14500000,178.00,25.81,0.00,,SOL staking reward
+2025-09-06,Buy,BTC,0.01500000,61900.00,928.50,3.25,,DCA weekly buy
+2025-09-09,Staking,ETH,0.00183000,3250.00,5.95,0.00,,Weekly ETH staking reward
+2025-09-15,Deposit,ETH,0.50000000,,,0.00,0xabc123def456789012345678901234567890abcd,Received from Coinbase
+2025-09-16,Staking,ETH,0.00181000,3280.00,5.94,0.00,,Weekly ETH staking reward
+2025-09-16,Staking,SOL,0.15000000,195.00,29.25,0.00,,SOL staking reward
+2025-09-20,Buy,ETH,0.30000000,3320.00,996.00,3.50,,Larger ETH buy
+2025-09-23,Staking,ETH,0.00184000,3300.00,6.07,0.00,,Weekly ETH staking reward
+2025-09-27,Sell,SOL,25.00000000,210.00,5250.00,15.50,,SOL profit taking - large gain
+2025-09-30,Staking,ETH,0.00180000,3350.00,6.03,0.00,,Weekly ETH staking reward
+2025-09-30,Staking,SOL,0.08000000,208.00,16.64,0.00,,SOL staking reward (reduced - sold position)
+2025-10-01,Earnings,BTC,0.00006100,63200.00,3.86,0.00,,Wealthsimple Earn interest
+2025-10-04,Buy,BTC,0.01500000,63500.00,952.50,3.25,,DCA weekly buy
+2025-10-07,Staking,ETH,0.00182000,3380.00,6.15,0.00,,Weekly ETH staking reward
+2025-10-07,Staking,SOL,0.08200000,215.00,17.63,0.00,,SOL staking reward
+2025-10-14,Staking,ETH,0.00181000,3420.00,6.19,0.00,,Weekly ETH staking reward
+2025-10-18,Buy,BTC,0.08000000,65800.00,5264.00,15.00,,Conviction buy - large
+2025-10-21,Staking,ETH,0.00183000,3500.00,6.41,0.00,,Weekly ETH staking reward
+2025-10-21,Staking,SOL,0.08500000,230.00,19.55,0.00,,SOL staking reward
+2025-10-25,Buy,ETH,0.20000000,3580.00,716.00,2.50,,DCA weekly buy
+2025-10-28,Staking,ETH,0.00180000,3600.00,6.48,0.00,,Weekly ETH staking reward
+2025-11-01,Earnings,BTC,0.00006500,67000.00,4.36,0.00,,Wealthsimple Earn interest
+2025-11-04,Staking,ETH,0.00184000,3800.00,6.99,0.00,,Weekly ETH staking reward
+2025-11-04,Staking,SOL,0.09000000,250.00,22.50,0.00,,SOL staking reward
+2025-11-08,Sell,ETH,0.40000000,4250.00,1700.00,6.00,,ETH rally sell - gain
+2025-11-11,Staking,ETH,0.00179000,4100.00,7.34,0.00,,Weekly ETH staking reward
+2025-11-15,Buy,BTC,0.01500000,68200.00,1023.00,3.50,,DCA weekly buy
+2025-11-18,Staking,ETH,0.00182000,4050.00,7.37,0.00,,Weekly ETH staking reward
+2025-11-18,Staking,SOL,0.09500000,268.00,25.46,0.00,,SOL staking reward
+2025-11-22,Sell,BTC,0.04000000,69500.00,2780.00,9.75,,Profit taking near highs
+2025-11-25,Staking,ETH,0.00181000,4000.00,7.24,0.00,,Weekly ETH staking reward
+2025-11-29,Buy,SOL,10.00000000,275.00,2750.00,8.00,,SOL breakout buy
+2025-12-01,Earnings,BTC,0.00007000,68500.00,4.80,0.00,,Wealthsimple Earn interest
+2025-12-02,Staking,ETH,0.00183000,3950.00,7.23,0.00,,Weekly ETH staking reward
+2025-12-02,Staking,SOL,0.10200000,272.00,27.74,0.00,,SOL staking reward
+2025-12-06,Buy,BTC,0.01500000,67800.00,1017.00,3.50,,DCA weekly buy
+2025-12-09,Staking,ETH,0.00180000,3980.00,7.16,0.00,,Weekly ETH staking reward
+2025-12-13,Sell,SOL,8.00000000,260.00,2080.00,6.00,,Trim SOL position
+2025-12-16,Staking,ETH,0.00182000,4020.00,7.32,0.00,,Weekly ETH staking reward
+2025-12-16,Staking,SOL,0.09800000,258.00,25.28,0.00,,SOL staking reward
+2025-12-20,Buy,ETH,0.25000000,4100.00,1025.00,3.50,,Year-end ETH buy
+2025-12-23,Staking,ETH,0.00184000,4080.00,7.51,0.00,,Weekly ETH staking reward
+2025-12-27,Withdrawal,ETH,1.00000000,,,0.00,0xa1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0,Move to hardware wallet
+2025-12-30,Staking,ETH,0.00181000,4050.00,7.33,0.00,,Year-end staking reward
+2025-12-30,Staking,SOL,0.10000000,265.00,26.50,0.00,,Year-end SOL staking reward

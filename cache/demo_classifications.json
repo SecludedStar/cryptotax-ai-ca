@@ -1,0 +1,202 @@
+{
+  "97d75a9bb99311ef": {
+    "category": "buy",
+    "confidence": 0.98,
+    "confidence_level": "high",
+    "reasoning": "Standard purchase on exchange. Adds to adjusted cost base pool.",
+    "cra_treatment": "non_taxable",
+    "taxable": false,
+    "generates_acquisition": true,
+    "generates_disposition": false
+  },
+  "82ed3ca457561723": {
+    "category": "buy",
+    "confidence": 0.98,
+    "confidence_level": "high",
+    "reasoning": "Standard purchase on exchange. Adds to adjusted cost base pool.",
+    "cra_treatment": "non_taxable",
+    "taxable": false,
+    "generates_acquisition": true,
+    "generates_disposition": false
+  },
+  "99bd20b52e3e189e": {
+    "category": "buy",
+    "confidence": 0.98,
+    "confidence_level": "high",
+    "reasoning": "Standard purchase on exchange. Adds to adjusted cost base pool.",
+    "cra_treatment": "non_taxable",
+    "taxable": false,
+    "generates_acquisition": true,
+    "generates_disposition": false
+  },
+  "157652e3cb22fc3b": {
+    "category": "staking_reward",
+    "confidence": 0.96,
+    "confidence_level": "high",
+    "reasoning": "Staking reward received. CRA treats as income at fair market value at time of receipt. Sets cost base for future disposition.",
+    "cra_treatment": "income",
+    "taxable": true,
+    "generates_acquisition": true,
+    "generates_disposition": false
+  },
+  "ccb9ff8c3227f120": {
+    "category": "buy",
+    "confidence": 0.98,
+    "confidence_level": "high",
+    "reasoning": "Standard purchase on exchange. Adds to adjusted cost base pool.",
+    "cra_treatment": "non_taxable",
+    "taxable": false,
+    "generates_acquisition": true,
+    "generates_disposition": false
+  },
+  "df8d952fb3838d46": {
+    "category": "staking_reward",
+    "confidence": 0.96,
+    "confidence_level": "high",
+    "reasoning": "Staking reward received. CRA treats as income at fair market value at time of receipt. Sets cost base for future disposition.",
+    "cra_treatment": "income",
+    "taxable": true,
+    "generates_acquisition": true,
+    "generates_disposition": false
+  },
+  "4e8035c13eb9326f": {
+    "category": "sell",
+    "confidence": 0.97,
+    "confidence_level": "high",
+    "reasoning": "Standard sale on exchange. Triggers capital gain/loss calculation based on ACB.",
+    "cra_treatment": "capital_gain",
+    "taxable": true,
+    "generates_acquisition": false,
+    "generates_disposition": true
+  },
+  "37003e84a04774a3": {
+    "category": "sell",
+    "confidence": 0.97,
+    "confidence_level": "high",
+    "reasoning": "Standard sale on exchange. Triggers capital gain/loss calculation based on ACB.",
+    "cra_treatment": "capital_gain",
+    "taxable": true,
+    "generates_acquisition": false,
+    "generates_disposition": true
+  },
+  "580983d2612c1650": {
+    "category": "buy",
+    "confidence": 0.98,
+    "confidence_level": "high",
+    "reasoning": "Standard purchase on exchange. Adds to adjusted cost base pool.",
+    "cra_treatment": "non_taxable",
+    "taxable": false,
+    "generates_acquisition": true,
+    "generates_disposition": false
+  },
+  "ef16271441528f07": {
+    "category": "staking_reward",
+    "confidence": 0.94,
+    "confidence_level": "high",
+    "reasoning": "Interest/earnings from platform lending or earn program. CRA treats as income at fair market value at time of receipt.",
+    "cra_treatment": "income",
+    "taxable": true,
+    "generates_acquisition": true,
+    "generates_disposition": false
+  },
+  "a135e592fbadbc64": {
+    "category": "airdrop",
+    "confidence": 0.65,
+    "confidence_level": "medium",
+    "reasoning": "Airdrop received. Tax treatment depends on whether it was solicited (income) or unsolicited (may be zero cost base). Flagged for human review.",
+    "cra_treatment": "income",
+    "taxable": true,
+    "generates_acquisition": true,
+    "generates_disposition": false
+  },
+  "cde4a2b4834c3ade": {
+    "category": "sell",
+    "confidence": 0.97,
+    "confidence_level": "high",
+    "reasoning": "Standard sale on exchange. Triggers capital gain/loss calculation based on ACB.",
+    "cra_treatment": "capital_gain",
+    "taxable": true,
+    "generates_acquisition": false,
+    "generates_disposition": true
+  },
+  "e9ab81258c80fb57": {
+    "category": "transfer",
+    "confidence": 0.9,
+    "confidence_level": "high",
+    "reasoning": "Deposit/transfer in from external wallet or exchange. Non-taxable \u2014 no change in beneficial ownership.",
+    "cra_treatment": "non_taxable",
+    "taxable": false,
+    "generates_acquisition": false,
+    "generates_disposition": false
+  },
+  "144dd68cb6f213ad": {
+    "category": "sell",
+    "confidence": 0.97,
+    "confidence_level": "high",
+    "reasoning": "Standard sale on exchange. Triggers capital gain/loss calculation based on ACB.",
+    "cra_treatment": "capital_gain",
+    "taxable": true,
+    "generates_acquisition": false,
+    "generates_disposition": true
+  },
+  "ac73167cbc27058d": {
+    "category": "transfer",
+    "confidence": 0.9,
+    "confidence_level": "high",
+    "reasoning": "Withdrawal/transfer out to external wallet or exchange. Non-taxable \u2014 no change in beneficial ownership.",
+    "cra_treatment": "non_taxable",
+    "taxable": false,
+    "generates_acquisition": false,
+    "generates_disposition": false
+  },
+  "f6c2f5ebd9aa4b3a": {
+    "category": "staking_reward",
+    "confidence": 0.96,
+    "confidence_level": "high",
+    "reasoning": "Staking reward received. CRA treats as income at fair market value at time of receipt. Sets cost base for future disposition.",
+    "cra_treatment": "income",
+    "taxable": true,
+    "generates_acquisition": true,
+    "generates_disposition": false
+  },
+  "24578d1e59a181fa": {
+    "category": "sell",
+    "confidence": 0.97,
+    "confidence_level": "high",
+    "reasoning": "Standard sale on exchange. Triggers capital gain/loss calculation based on ACB.",
+    "cra_treatment": "capital_gain",
+    "taxable": true,
+    "generates_acquisition": false,
+    "generates_disposition": true
+  },
+  "78e5d4449b82fa62": {
+    "category": "transfer",
+    "confidence": 0.9,
+    "confidence_level": "high",
+    "reasoning": "Deposit/transfer in from external wallet or exchange. Non-taxable \u2014 no change in beneficial ownership.",
+    "cra_treatment": "non_taxable",
+    "taxable": false,
+    "generates_acquisition": false,
+    "generates_disposition": false
+  },
+  "e124dcc9121ae75d": {
+    "category": "buy",
+    "confidence": 0.98,
+    "confidence_level": "high",
+    "reasoning": "Standard purchase on exchange. Adds to adjusted cost base pool.",
+    "cra_treatment": "non_taxable",
+    "taxable": false,
+    "generates_acquisition": true,
+    "generates_disposition": false
+  },
+  "e356ee438a5ff65e": {
+    "category": "sell",
+    "confidence": 0.97,
+    "confidence_level": "high",
+    "reasoning": "Standard sale on exchange. Triggers capital gain/loss calculation based on ACB.",
+    "cra_treatment": "capital_gain",
+    "taxable": true,
+    "generates_acquisition": false,
+    "generates_disposition": true
+  }
+}
